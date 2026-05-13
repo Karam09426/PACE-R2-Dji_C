@@ -1,0 +1,26 @@
+.DS_Store
+Thumbs.db
+build/
+
+# CMake / Ninja generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Embedded build outputs
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.obj
+*.d
+
+# Local tool state
+.qoder/
+.idea/
